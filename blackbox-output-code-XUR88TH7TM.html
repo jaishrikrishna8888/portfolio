@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boisterous | Photographer | Poet | Developer</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            line-height: 1.6; 
+            color: #333; 
+            overflow-x: hidden;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Header/Hero */
+        header { 
+            height: 100vh; 
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover;
+            display: flex; 
+            align-items: center; 
+            text-align: center; 
+            color: white;
+        }
+        .hero-content h1 { 
+            font-size: 4rem; 
+            margin-bottom: 1rem; 
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .hero-content p { 
+            font-size: 1.5rem; 
+            margin-bottom: 2rem; 
+        }
+        .cta-btn { 
+            display: inline-block; 
+            background: #ff6b6b; 
+            color: white; 
+            padding: 15px 30px; 
+            text-decoration: none; 
+            border-radius: 50px; 
+            font-weight: bold; 
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .cta-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(255,107,107,0.4); }
+        
+        /* Sections */
+        section { padding: 80px 0; }
+        .section-title { 
+            text-align: center; 
+            font-size: 3rem; 
+            margin-bottom: 3rem; 
+            color: #2c3e50;
+        }
+        
+        /* About */
+        #about { background: #f8f9fa; }
+        .about-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 4rem; align-items: center; }
+        .skills { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+        .skill-tag { 
+            background: #ff6b6b; 
+            color: white; 
+            padding: 10px 20px; 
+            border-radius: 25px; 
+            font-weight: bold;
+        }
+        
+        /* Portfolio Grid */
+        #portfolio { background: white; }
+        .portfolio-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+            gap: 2rem; 
+        }
+        .portfolio-item { 
+            position: relative; 
+            height: 300px; 
+            border-radius: 15px; 
+            overflow: hidden; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .portfolio-item:hover { transform: scale(1.05); }
+        .portfolio-item img { width: 100%; height: 100%; object-fit: cover; }
+        .portfolio-overlay { 
+            position: absolute; 
+            bottom: 0; 
+            left: 0; 
+            right: 0; 
+            background: linear-gradient(transparent, rgba(0,0,0,0.8)); 
+            color: white; 
+            padding: 2rem; 
+        }
+        
+        /* Education */
+        #education { background: #2c3e50; color: white; }
+        .edu-timeline { max-width: 800px; margin: 0 auto; }
+        .edu-item { 
+            display: flex; 
+            margin-bottom: 3rem; 
+            position: relative;
+        }
+        .edu-item::before { 
+            content: ''; 
+            position: absolute; 
+            left: 20px; 
+            top: 0; 
+            bottom: -3rem; 
+            width: 2px; 
+            background: #ff6b6b;
+        }
+        .edu-date { 
+            width: 120px; 
+            font-weight: bold; 
+            color: #ff6b6b; 
+            text-align: right; 
+            margin-right: 2rem;
+        }
+        
+        /* Contact */
+        #contact { background: #f8f9fa; text-align: center; }
+        .contact-links { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-top: 2rem; }
+        .contact-links a { 
+            color: #333; 
+            font-size: 1.2rem; 
+            transition: color 0.3s;
+        }
+        .contact-links a:hover { color: #ff6b6b; }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+            .about-grid { grid-template-columns: 1fr; text-align: center; }
+            .section-title { font-size: 2rem; }
+            .contact-links { flex-direction: column; align-items: center; }
+        }
+        
+        /* Smooth scroll */
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body>
+    <!-- Hero -->
+    <header>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Boisterous</h1>
+                <p>Photographer | Poet | Shayar | Writer | Python Developer</p>
+                <a href="#portfolio" class="cta-btn">Explore My Work</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Profile" style="width: 100%; border-radius: 15px;">
+                </div>
+                <div>
+                    <h3>Creative Technologist</h3>
+                    <p>I'm a multidisciplinary creator blending art and technology. From capturing emotions through photography to crafting words that resonate as poetry and shayari, I express the human experience in multiple dimensions.</p>
+                    <p>Currently pursuing Biotechnology at <strong>IISER Pune</strong>, I bring analytical rigor to my creative pursuits and code elegant solutions in Python and CSS.</p>
+                    <div class="skills">
+                        <span class="skill-tag">Photography</span>
+                        <span class="skill-tag">Poetry</span>
+                        <span class="skill-tag">Shayari</span>
+                        <span class="skill-tag">Writing</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">Biotech</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1579586140626-5988118d1e9e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Photography">
+                    <div class="portfolio-overlay">
+                        <h3>Photography</h3>
+                        <p>Capturing moments that speak</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Poetry">
+                    <div class="portfolio-overlay">
+                        <h3>Poetry & Shayari</h3>
+                        <p>Words that touch the soul</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Writing">
+                    <div class="portfolio-overlay">
+                        <h3>Writing</h3>
+                        <p>Stories waiting to be told</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1516321310764-9f3c2845f693?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Coding">
+                    <div class="portfolio-overlay">
+                        <h3>Python & CSS</h3>
+                        <p>Code as creative expression</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="edu-timeline">
+                <div class="edu-item">
+                    <div class="edu-date">2023 - Present</div>
+                    <div>
+                        <h3>IISER Pune</h3>
+                        <p><strong>BS-MS Biotechnology</strong><br>Indian Institute of Science Education and Research</p>
+                    </div>
+                </div>
+                <div class="edu-item">
+                    <div class="edu-date">2021 - 2023</div>
+                    <div>
+                        <h3>Class 12th</h3>
+                        <p><strong>90%</strong><br>Science Stream</p>
+                    </div>
+                </div>
+                <div class="edu-item">
+                    <div class="edu-date">2019 - 2021</div>
+                    <div>
+                        <h3>Class 10th</h3>
+                        <p><strong>94%</strong><br>CBSE Board</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Connect With Me</h2>
+            <p>Ready to collaborate? Let's create something extraordinary together.</p>
+            <div class="contact-links">
+                <a href="https://linktr.ee/boisterous?utm_source=linktree_profile_share&ltsid=eb320838-3692-439d-9cf8-fb02c2abe809" target="_blank">🌐 Linktree</a>
+                <a href="mailto:your.email@example.com">✉️ Email</a>
+                <a href="https://instagram.com/yourhandle" target="_blank">📸 Instagram</a>
+                <a href="https://github.com/yourusername" target="_blank">💻 GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
